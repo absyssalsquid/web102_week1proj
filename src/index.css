@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Bokor&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Grenze:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  line-height: 1.25;
+
+  color: rgba(37, 29, 15, 0.87);
+  background-color: rgb(237, 222, 208);
+  font-size: 12px;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: #cf1212;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-family: "Grenze", system-ui, serif;
+  font-size: 1.8em;
+  line-height: 1.1;
+  margin: 0;
+  text-align: center;
+}
+
+.card-container{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 1em 0;
+}
+
+.Card{
+  border: 1px solid;
+  border-radius: 1em;
+  margin: 1%;
+  position: relative;
+}
+
+.Card img {
+  width: 100%;
+  height: 200px;
+  border-radius: 1em 1em 0 0;
+  border: none;
+  object-fit: cover;
+}
+
+.Card .text{
+  padding: 1em 1em 3em 1em;
+}
+
+.Card .title{
+  font-family: "Grenze", Georgia, 'Times New Roman', Times, serif;
+  margin: 0;
+  font-size: 1.5em;
+}
+
+.Card p{
+  margin-top: 0.7em;
+  margin-bottom: 0.7em;
+}
+
+.Card p.small{
+  font-style: italic;
+  font-size: 0.9em;
+}
+
+.Card .register{
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  padding: 0.6em 0;
+  border-radius:  0 0 1em 1em;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.3);
+
+  cursor: pointer;
+}
+
+.Card .register:hover{
+  background-color: rgba(207, 18, 18, 0.8);
+  color: antiquewhite;
+}
+
+@media screen and (min-width:450px) {
+  :root {font-size: 14px;}
+}
+
+@media screen and ((min-width:450px) or (max-aspect-ratio: 0.7)){
+  .Card img {height: 250px;}
+}
+
+@media screen and (min-width:680px){
+  h1 {font-size: 3.2em;}
+  .Card{max-width: 300px;}
+}
